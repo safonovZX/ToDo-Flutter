@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/cultuc/startify/gateway-api/src -name \"*.module.ts\" | head -20 && find /Users/cultuc/startify/gateway-api/src -name \"queue*\" -o -name \"*queue*\" | head -20)",
+      "Read(//Users/cultuc/startify/gateway-api/src/**)"
+    ]
+  }
+}

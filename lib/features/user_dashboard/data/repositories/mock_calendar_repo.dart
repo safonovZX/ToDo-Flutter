@@ -1,25 +1,27 @@
-import '../models/action_item_model.dart';
+import '../../domain/entities/calendar_event.dart';
+import '../../domain/repositories/calendar_repository.dart';
 
-class MockCalendarRepository {
-  static List<ActionItemModel> getEvents() {
+class MockCalendarRepository implements CalendarRepository {
+  @override
+  Future<List<CalendarEvent>> getEvents() async {
+    await Future.delayed(const Duration(seconds: 1)); // Simulate network delay
+
     return [
-      ActionItemModel(
-        userName: "Арсений Иванченко",
-        role: "События",
-        taskTitle: "Материал для блога",
+      CalendarEvent(
+        title: "Материал для блога",
+        time: "10:00 - 12:00",
+        category: "События",
         progress: 45,
-        timeAgo: "10:00 - 12:00",
         userAvatar: "https://i.pravatar.cc/150?u=9",
-        isActive: true,
-      ),
-      ActionItemModel(
         userName: "Арсений Иванченко",
-        role: "Мероприятия",
-        taskTitle: "Съемка видео",
+      ),
+      CalendarEvent(
+        title: "Съемка видео",
+        time: "14:00 - 15:30",
+        category: "Мероприятия",
         progress: 80,
-        timeAgo: "14:00 - 15:30",
         userAvatar: "https://i.pravatar.cc/150?u=10",
-        isActive: true,
+        userName: "Арсений Иванченко",
       ),
     ];
   }

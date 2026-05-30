@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/features/user_dashboard/data/repositories/mock_task_repository.dart';
 import 'package:flutter_application_1/features/user_dashboard/data/models/todo_model.dart';
-import '../widgets/shared/customBottomNav.dart';
-import 'MainDashboardContent.dart';
+import '../widgets/shared/custom_bottom_nav.dart';
+import 'main_dashboard_content.dart';
 import 'tasks.dart';
 
 import 'team.dart';
-import 'calendar.dart';
+import 'calendar_screen.dart';
 import 'profile.dart';
 
 class DashboardScreen extends StatefulWidget {
